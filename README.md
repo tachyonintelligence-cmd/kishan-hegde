@@ -1,2 +1,5 @@
-# kishan-hegde
-Digital visiting card — Kishan Hegde [cb:f9172380-659b-4cc5-b55f-c8db68a502f7]
+# Kishan Hegde — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/kishan-hegde/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
